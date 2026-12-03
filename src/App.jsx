@@ -1,8 +1,8 @@
 import "./App.css";
 import {
-  Github,
+  Globe as Github,
   Mail,
-  Linkedin,
+  Share2 as Linkedin,
   ArrowUpRight,
   Code2,
   Menu,
